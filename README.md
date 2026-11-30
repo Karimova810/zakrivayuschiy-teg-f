@@ -15,3 +15,7 @@
 ## Ссылка на репозиторий
 
 https://github.com/Karimova810/zakrivayuschiy-teg-f
+
+## Ссылка на опубликованный сайт
+
+https://karimova810.github.io/zakrivayuschiy-teg-f/

@@ -63,7 +63,7 @@
 
           </button>
 
-          <button class="card__like-button" type="button">
+          <button class="button card__like-button" type="button">
             <span class="button__text">Like</span>
           </button>
         </div>
@@ -76,7 +76,7 @@
 
       <div class="card__image-wrapper">
         <img class="card__image filter-grayscale" src="./images/card-01.png"
-          alt="Пиксельный фургон на фоне ночного пейзажа" />
+          alt="Пиксельный фургон на фоне ночного пейзажа" loading="lazy" />
         <span class="card__label">Интерес</span>
       </div>
 
@@ -110,7 +110,7 @@
 
           </button>
 
-          <button class="card__like-button" type="button">
+          <button class="button card__like-button" type="button">
             <span class="button__text">Like</span>
           </button>
         </div>
@@ -123,7 +123,7 @@
 
       <div class="card__image-wrapper">
         <img class="card__image filter-saturate" src="./images/card-01.png"
-          alt="Пиксельный фургон на фоне ночного пейзажа" />
+          alt="Пиксельный фургон на фоне ночного пейзажа" loading="lazy" />
         <span class="card__label">Сомнения</span>
       </div>
 
@@ -156,7 +156,7 @@
 
           </button>
 
-          <button class="card__like-button" type="button">
+          <button class="button card__like-button" type="button">
             <span class="button__text">Like</span>
           </button>
         </div>
@@ -169,7 +169,7 @@
 
       <div class="card__image-wrapper">
         <img class="card__image filter-hue-rotate" src="./images/card-01.png"
-          alt="Пиксельный фургон на фоне ночного пейзажа" />
+          alt="Пиксельный фургон на фоне ночного пейзажа" loading="lazy" />
         <span class="card__label">Идеал</span>
       </div>
 
@@ -203,7 +203,7 @@
 
           </button>
 
-          <button class="card__like-button" type="button">
+          <button class="button card__like-button" type="button">
             <span class="button__text">Like</span>
           </button>
         </div>
@@ -216,7 +216,7 @@
 
       <div class="card__image-wrapper">
         <img class="card__image filter-invert" src="./images/card-01.png"
-          alt="Пиксельный фургон на фоне ночного пейзажа" />
+          alt="Пиксельный фургон на фоне ночного пейзажа" loading="lazy" />
         <span class="card__label">Поддержка</span>
       </div>
 
@@ -251,7 +251,7 @@
 
           </button>
 
-          <button class="card__like-button" type="button">
+          <button class="button card__like-button" type="button">
             <span class="button__text">Like</span>
           </button>
         </div>
@@ -263,8 +263,8 @@
       </h2>
 
       <div class="card__image-wrapper">
-        <img class="card__image filter-sepia" src="./images/card-01.png"
-          alt="Пиксельный фургон на фоне ночного пейзажа" />
+        <img class="card__image filter-sepia" src="./images/card-01.png" alt="Пиксельный фургон на фоне ночного пейзажа"
+          loading="lazy" />
         <span class="card__label">Поиск</span>
       </div>
 
@@ -297,7 +297,7 @@
 
           </button>
 
-          <button class="card__like-button" type="button">
+          <button class="button card__like-button" type="button">
             <span class="button__text">Like</span>
           </button>
         </div>
@@ -309,8 +309,8 @@
       </h2>
 
       <div class="card__image-wrapper">
-        <img class="card__image filter-blur" src="./images/card-01.png"
-          alt="Пиксельный фургон на фоне ночного пейзажа" />
+        <img class="card__image filter-blur" src="./images/card-01.png" alt="Пиксельный фургон на фоне ночного пейзажа"
+          loading="lazy" />
         <span class="card__label">Усталость</span>
       </div>
 
@@ -344,7 +344,7 @@
 
           </button>
 
-          <button class="card__like-button" type="button">
+          <button class="button card__like-button" type="button">
             <span class="button__text">Like</span>
           </button>
         </div>
@@ -357,7 +357,7 @@
 
       <div class="card__image-wrapper">
         <img class="card__image filter-multiple" src="./images/card-01.png"
-          alt="Пиксельный фургон на фоне ночного пейзажа" />
+          alt="Пиксельный фургон на фоне ночного пейзажа" loading="lazy" />
         <span class="card__label">Вперёд</span>
       </div>
 
@@ -393,13 +393,14 @@
 
           </button>
 
-          <button class="card__like-button" type="button">
+          <button class="button card__like-button" type="button">
             <span class="button__text">Like</span>
           </button>
         </div>
       </div>
     </article>
-    <button class="save-button" type="button" onclick="window['save-dialog'].showModal()" aria-controls="save-dialog">
+    <button class="button save-button" type="button" onclick="window['save-dialog'].showModal()"
+      aria-controls="save-dialog">
       <svg width="21" height="21" aria-hidden="true">
         <use href="./svg/floppy.svg#floppy"></use>
       </svg>
@@ -416,7 +417,7 @@
     </p>
 
     <form method="dialog">
-      <button class="dialog__button" type="submit">
+      <button class="button dialog__button" type="submit">
         <span class="button__text">ОК</span>
       </button>
     </form>
